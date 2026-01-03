@@ -29,10 +29,7 @@ With data literally in my name and AI in my veins, I help companies make smarter
 [![dbt-translate](https://img.shields.io/badge/dbt--translate-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/datnguye/dbt-translate)
 [![mssql-num2words](https://img.shields.io/badge/mssql--num2words-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/datnguye/mssql-num2words)
 
-
-### Github Statistics 🤟
-![image](https://github-readme-stats.vercel.app/api/top-langs/?username=datnguye&theme=radical)
-![image](https://github-readme-stats.vercel.app/api?username=datnguye&show_icons=true&show_icons=true&theme=radical&count_private=true&cache_seconds=1800&line_height=24)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9818368894527523"
-     crossorigin="anonymous"></script>
+[![dbt-tags](https://img.shields.io/badge/dbt--tags-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/infinitelambda/dbt-tags)
+[![dq-tools](https://img.shields.io/badge/dq--tools-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/infinitelambda/dq-tools)
+[![dbt-audit-helper-ext](https://img.shields.io/badge/dbt--audit--helper--ext-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/infinitelambda/dbt-audit-helper-ext)
+[![pre-commit-jira-helper](https://img.shields.io/badge/pre--commit--jira--helper-30363D?style=for-the-badge&logo=GitHub&logoColor=#EA4AAA)](https://github.com/infinitelambda/pre-commit-jira-helper)
