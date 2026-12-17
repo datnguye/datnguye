@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" role="img" aria-labelledby="title">
+<title id="title">datnguye/dbterd</title>
+<style>text { font: 500 15px Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #b8a8a1; } .name { font-size: 22px; font-weight: 700; fill: #f3eae2; } .owner { font-weight: 400; fill: #b8a8a1; } .mono { font: 600 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ee9287; }</style>
+<rect x=".5" y=".5" width="879" height="235" rx="16" fill="#191413" stroke="#3c312e"/>
+<text x="36" y="78" style="font-size:46px;font-weight:800;fill:#f3eae2"><tspan class="owner">datnguye/</tspan>dbterd</text>
+<text x="36" y="126" style="font-size:28px">Generate the ERD as code</text><text x="36" y="161" style="font-size:28px">from your dbt artifacts</text>
+<path transform="translate(36 186) scale(1.5)" d="M8 .25l2.4 4.9 5.350.8-3.900 3.750.95 5.300L8 12.500 3.200 15l.95-5.300L.25 5.950l5.350-.8z" fill="#ee9287"/><text x="70" y="207" class="mono" style="font-size:25px">340+</text>
+<path d="M614 92h44V68h44M614 112h44v66h44" fill="none" stroke="#ee9287" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="490" y="62" width="124" height="94" rx="8" fill="#241d1b" stroke="#dd776c"/><text x="502" y="84" class="mono">orders</text><rect x="502" y="99" width="84" height="7" rx="3.5" fill="#3c312e"/><rect x="502" y="119" width="62" height="7" rx="3.5" fill="#3c312e"/><rect x="502" y="139" width="74" height="7" rx="3.5" fill="#3c312e"/><rect x="702" y="32" width="124" height="74" rx="8" fill="#241d1b" stroke="#3c312e"/><text x="714" y="54" class="mono">customers</text><rect x="714" y="69" width="84" height="7" rx="3.5" fill="#3c312e"/><rect x="714" y="89" width="62" height="7" rx="3.5" fill="#3c312e"/><rect x="702" y="136" width="124" height="74" rx="8" fill="#241d1b" stroke="#3c312e"/><text x="714" y="158" class="mono">products</text><rect x="714" y="173" width="84" height="7" rx="3.5" fill="#3c312e"/><rect x="714" y="193" width="62" height="7" rx="3.5" fill="#3c312e"/>
+</svg>

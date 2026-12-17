@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 0 422 156" role="img" aria-labelledby="title">
+<title id="title">datnguye/lazy</title>
+<style>text { font: 500 15px Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #b8a8a1; } .name { font-size: 22px; font-weight: 700; fill: #f3eae2; } .owner { font-weight: 400; fill: #b8a8a1; } .mono { font: 600 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ee9287; }</style>
+<rect x=".5" y=".5" width="415" height="149" rx="16" fill="#191413" stroke="#3c312e"/>
+<text x="24" y="42" class="name"><tspan class="owner">datnguye/</tspan>lazy</text><text x="24" y="70">A harness for lazy programming: the best</text><text x="24" y="92">code is the code never written</text><circle cx="29" cy="125" r="4" fill="#dd776c"/><text x="42" y="130" class="mono">agents</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -8 120 110" role="img" aria-labelledby="title">
+<title id="title">SQL</title>
+<rect x=".5" y=".5" width="115" height="95" rx="14" fill="#191413" stroke="#3c312e"/>
+<svg xmlns="http://www.w3.org/2000/svg" x="41" y="18" width="34" height="34" viewBox="0 0 24 24"><path fill="none" stroke="#ee9287" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a2 2 0 0 1 2 2v4a2 2 0 1 1-4 0v-4a2 2 0 0 1 2-2m5 0v8h4m-8-1l1 1M3 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1"/></svg>
+<text x="58" y="77" text-anchor="middle" font-family="Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#f3eae2">SQL</text>
+</svg>

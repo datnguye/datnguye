@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 0 422 124" role="img" aria-labelledby="title">
+<title id="title">Mockup-first UX</title>
+<style>text { font: 500 15px Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #b8a8a1; } .name { font-size: 22px; font-weight: 700; fill: #f3eae2; } .owner { font-weight: 400; fill: #b8a8a1; } .mono { font: 600 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ee9287; }</style>
+<rect x=".5" y=".5" width="415" height="117" rx="16" fill="#191413" stroke="#3c312e"/>
+<text x="24" y="44" class="name">Mockup-first UX</text><text x="24" y="73">A clickable mockup, reviewed in a loop</text><text x="24" y="95">until the reviewer says SHIP</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -8 120 110" role="img" aria-labelledby="title">
+<title id="title">VS Code</title>
+<rect x=".5" y=".5" width="115" height="95" rx="14" fill="#191413" stroke="#3c312e"/>
+<svg xmlns="http://www.w3.org/2000/svg" x="41" y="18" width="34" height="34" viewBox="0 0 24 24"><path fill="#ee9287" d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61l7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3l-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg>
+<text x="58" y="77" text-anchor="middle" font-family="Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#f3eae2">VS Code</text>
+</svg>

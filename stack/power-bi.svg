@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -8 120 110" role="img" aria-labelledby="title">
+<title id="title">Power BI</title>
+<rect x=".5" y=".5" width="115" height="95" rx="14" fill="#191413" stroke="#3c312e"/>
+<svg xmlns="http://www.w3.org/2000/svg" x="41" y="18" width="34" height="34" viewBox="0 0 24 24"><path fill="#ee9287" d="M10 12a1 1 0 0 1 1 1v11H4a1 1 0 0 1-1-1V13a1 1 0 0 1 1-1zm-2-.5V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v17h-4.5V13a1.5 1.5 0 0 0-1.5-1.5zm5-6V1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v22a1 1 0 0 1-1 1h-3.5V7A1.5 1.5 0 0 0 15 5.5z"/></svg>
+<text x="58" y="77" text-anchor="middle" font-family="Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#f3eae2">Power BI</text>
+</svg>
